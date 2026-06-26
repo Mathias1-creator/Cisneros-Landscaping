@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Cisneros Landscaping | Redwood City, CA</title>
+  <meta name="description" content="Contact Cisneros Landscaping in Redwood City, CA. Call (650) 222-1908 any time — we're available 24 hours a day, 7 days a week, including emergencies." />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Contact page extras */
+    .contact-page { padding: 5rem 0; }
+
+    .contact-page-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+    @media (max-width: 760px) {
+      .contact-page-grid { grid-template-columns: 1fr; gap: 3rem; }
+    }
+
+    .contact-headline { margin-bottom: 2.5rem; }
+    .contact-headline h2 { margin-bottom: .5rem; }
+    .contact-headline p  { color: var(--muted); font-size: 1.0625rem; line-height: 1.7; }
+
+    .c-item { display: flex; gap: 1.125rem; margin-bottom: 2rem; }
+    .c-icon {
+      width: 44px; height: 44px;
+      background: var(--green-tint);
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      color: var(--green);
+    }
+    .c-icon svg { width: 20px; height: 20px; }
+    .c-label {
+      display: block;
+      font-size: .775rem;
+      font-weight: 600;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: .3rem;
+    }
+    .c-value { font-size: 1.0625rem; font-weight: 500; color: var(--text); line-height: 1.6; }
+    .c-value a { color: var(--text); font-weight: 500; transition: color var(--t); }
+    .c-value a:hover { color: var(--accent); }
+
+    .area-note {
+      background: var(--green-tint);
+      border-left: 3px solid var(--green);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 1.125rem 1.375rem;
+      margin-top: 2.5rem;
+    }
+    .area-note p { font-size: .9375rem; color: var(--green); font-weight: 500; line-height: 1.65; }
+
+    /* Right side: big call to action card */
+    .cta-card {
+      background: var(--green);
+      background-image: radial-gradient(ellipse at 80% 20%, #2A5040 0%, #1E3A2F 100%);
+      border-radius: var(--radius);
+      padding: 3rem 2.5rem;
+      color: rgba(255,255,255,.85);
+    }
+    .cta-card .section-tag { color: rgba(255,255,255,.5); }
+    .cta-card h2 { color: var(--white); margin-bottom: 1rem; font-size: clamp(1.5rem, 3vw, 2rem); }
+    .cta-card p { color: rgba(255,255,255,.7); font-size: 1.0625rem; line-height: 1.75; margin-bottom: 2rem; }
+
+    .cta-action {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .cta-action-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: var(--radius-sm);
+      padding: 1.125rem 1.25rem;
+      text-decoration: none;
+      color: var(--white);
+      font-weight: 600;
+      font-size: 1.0625rem;
+      transition: all var(--t);
+    }
+    .cta-action-item:hover {
+      background: rgba(255,255,255,.14);
+      border-color: rgba(255,255,255,.3);
+      color: var(--white);
+    }
+    .cta-action-icon {
+      width: 40px; height: 40px;
+      background: var(--accent);
+      border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .cta-action-icon svg { width: 18px; height: 18px; color: var(--white); }
+    .cta-action-sub {
+      display: block;
+      font-size: .8125rem;
+      font-weight: 400;
+      color: rgba(255,255,255,.55);
+      margin-top: .1rem;
+    }
+
+    .divider-rule {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,.12);
+      margin: 2rem 0;
+    }
+    .cta-availability {
+      font-size: .875rem;
+      color: rgba(255,255,255,.5);
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+    }
+    .availability-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: #4ade80;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Header ─────────────────────────────── -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="wordmark">Cisneros Landscaping</a>
+    <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+      <svg class="icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+      <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" role="navigation" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a href="tel:+16502221908" class="btn btn-primary btn-sm header-cta">Call Now</a>
+  </div>
+</header>
+
+<!-- ── Page Header ────────────────────────── -->
+<div class="page-header">
+  <div class="container">
+    <h1>Get in Touch</h1>
+    <p>We're available 24 hours a day, 7 days a week — including emergencies. Reach out any time.</p>
+  </div>
+</div>
+
+<!-- ── Contact Body ───────────────────────── -->
+<section class="contact-page">
+  <div class="container">
+    <div class="contact-page-grid">
+
+      <!-- Left: info -->
+      <div>
+        <div class="contact-headline">
+          <span class="section-tag">Contact Information</span>
+          <h2>Let's Talk About Your Project</h2>
+          <p>Whether you need a full landscape design, a quick repair, or ongoing maintenance — give us a call or send an email. We serve Redwood City and the entire Peninsula.</p>
+        </div>
+
+        <div class="c-item">
+          <div class="c-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.36 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.34 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <span class="c-label">Phone</span>
+            <div class="c-value"><a href="tel:+16502221908">(650) 222-1908</a></div>
+          </div>
+        </div>
+
+        <div class="c-item">
+          <div class="c-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <span class="c-label">Email</span>
+            <div class="c-value"><a href="mailto:cisneros_landscaping5345@yahoo.com">cisneros_landscaping5345@yahoo.com</a></div>
+          </div>
+        </div>
+
+        <div class="c-item">
+          <div class="c-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <span class="c-label">Hours</span>
+            <div class="c-value">Open 24 hours, 7 days a week<br>Emergency service available</div>
+          </div>
+        </div>
+
+        <div class="c-item">
+          <div class="c-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <span class="c-label">Service Area</span>
+            <div class="c-value">Redwood City, CA<br>and the surrounding Peninsula / Bay Area</div>
+          </div>
+        </div>
+
+        <div class="area-note">
+          <p>
+            <strong>Serving Redwood City &amp; the Peninsula</strong><br>
+            We proudly serve Redwood City and surrounding communities throughout the Peninsula and Bay Area, including residential neighborhoods and commercial properties alike.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right: CTA card -->
+      <div>
+        <div class="cta-card">
+          <span class="section-tag">Available Now</span>
+          <h2>How Would You Like to Reach Us?</h2>
+          <p>We're a family business — when you call, you're talking to someone who cares about getting the job done right. No call centers, no run-around.</p>
+
+          <div class="cta-action">
+            <a href="tel:+16502221908" class="cta-action-item">
+              <div class="cta-action-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.36 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.34 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                Call (650) 222-1908
+                <span class="cta-action-sub">Tap to call — fastest response</span>
+              </div>
+            </a>
+            <a href="mailto:cisneros_landscaping5345@yahoo.com" class="cta-action-item">
+              <div class="cta-action-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                Send an Email
+                <span class="cta-action-sub">cisneros_landscaping5345@yahoo.com</span>
+              </div>
+            </a>
+          </div>
+
+          <hr class="divider-rule" />
+          <p class="cta-availability">
+            <span class="availability-dot" aria-hidden="true"></span>
+            Available 24 hours · 7 days a week · Emergency service
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ─────────────────────────────── -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">Cisneros Landscaping</span>
+        <p class="footer-tagline">Commercial &amp; residential landscaping<br>in Redwood City, CA and the Peninsula.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+16502221908">(650) 222-1908</a>
+        <a href="mailto:cisneros_landscaping5345@yahoo.com">cisneros_landscaping5345<br>@yahoo.com</a>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <address>
+          Open 24 hours<br>
+          7 days a week<br>
+          Emergency service available
+        </address>
+      </div>
+      <div>
+        <h4>Service Area</h4>
+        <p>Redwood City, CA<br>and the surrounding<br>Peninsula / Bay Area</p>
+      </div>
+    </div>
+    <hr class="footer-rule" />
+    <p class="footer-copy">© 2013–2026 Cisneros Landscaping. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
